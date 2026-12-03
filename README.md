@@ -25,3 +25,11 @@ dcd3ad6e368fbe19d03f37054a40dbaf40d676f4
 x64
 
 PS C:\Users\Sophia\se-lab1-Dichoso> 
+
+## Reflection
+1. What did the AI get right, and what did it get wrong or leave out?
+- The AI got right to write a function that returns the average of a list of numbers. It got wrong to check if the list is empty and it should return 0.
+2. Why should you write tests before trusting AI-generated code?
+- To see what went wrong in the code, because if there is no testing and it is an AI-generated code, you don't know if it's correct. If you deployed it in GitHub, Vercel, Netlify, or any other platforms, it could have bugs and huge errors and it could be hard to debug it.
+3. Why does it matter that your commits show your real name and email?
+- To link your commits to your GitHub account, so that you can see your commits and repositories in your GitHub profile.
