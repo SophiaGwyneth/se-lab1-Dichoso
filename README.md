@@ -10,10 +10,13 @@ Nowadays, traffic is the most common problem here in the Philippines. I want to 
 ## Setup 
 PS C:\Users\Sophia\se-lab1-Dichoso> git --version
 git version 2.52.0.windows.1
+
 PS C:\Users\Sophia\se-lab1-Dichoso> python --version
 Python 3.13.6
+
 PS C:\Users\Sophia\se-lab1-Dichoso> code --version
 1.145.3
+
 dcd3ad6e368fbe19d03f37054a40dbaf40d676f4
 x64
 PS C:\Users\Sophia\se-lab1-Dichoso> 
